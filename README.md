@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 Aspiring Full-Stack Developer <br>🚀 Exploring AI, Web Development, and Automation <br>📚 Class 10 Student <br>🌄 Lifelong Learner<br>|2+ year of Experience|
+Full-Stack Developer <br> AI , Web Development <br>|2+ year of Experience|
 
 
 ## 🌐 Socials:
